@@ -124,20 +124,42 @@ h3{font-size:1rem;line-height:1.35;letter-spacing:.02em}
 
 /* phone */
 .phone-wrap{margin:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(circle at 50% 45%,#10232c 0,var(--bg) 70%);padding:clamp(28px,4vw,56px) 16px;position:relative}
-.phone{width:min(320px,100%);background:#1d1d1f;border-radius:44px;padding:11px;box-shadow:0 0 0 1px #333 inset,0 30px 60px rgba(0,0,0,.6)}
-.screen{background:#fff;border-radius:34px;overflow:hidden;font-family:-apple-system,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif;color:#000}
-.sbar{display:flex;justify-content:space-between;padding:12px 26px 4px;font-size:14px;font-weight:600}
-.thread-h{text-align:center;padding:4px 0 10px;border-bottom:1px solid #e1e1e6;background:#f8f8f8}
-.thread-h i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#8e8e93;color:#fff;font-style:normal;font-weight:600;margin:0 auto 4px;font-size:15px}
-.thread-h b{font-size:12px;font-weight:500}
-.msgs{padding:14px 12px 18px}
-.ts{text-align:center;font-size:11px;color:#8e8e93;margin-bottom:8px}
-.bub{background:#e9e9eb;border-radius:18px;padding:10px 13px;font-size:13.5px;line-height:1.38;max-width:93%}
-.bub+.bub{margin-top:6px}
-.bub .r{display:flex;justify-content:space-between;gap:10px}
-.bub .r span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap}
-.bub .bad{color:#c4000f;font-weight:600}
-.bub hr{border:0;border-top:1px solid #cfcfd3;margin:7px 0}
+.iphone{position:relative;width:min(330px,100%);aspect-ratio:9/19.3;background:#0b0b0c;border-radius:54px;padding:12px;box-shadow:0 0 0 2px #2c2d30,0 0 0 4px #121314,0 40px 80px rgba(0,0,0,.7),0 0 120px rgba(1,183,255,.08)}
+.island{position:absolute;top:22px;left:50%;transform:translateX(-50%);width:96px;height:28px;background:#000;border-radius:20px;z-index:3}
+.scr{height:100%;background:#fff;border-radius:43px;overflow:hidden;display:flex;flex-direction:column;font-family:-apple-system,"SF Pro Text","Helvetica Neue",system-ui,Roboto,sans-serif;color:#000;-webkit-font-smoothing:antialiased;position:relative}
+.ios-sbar{display:flex;justify-content:space-between;align-items:center;padding:15px 26px 0 34px;height:44px;font-size:15px;font-weight:600;letter-spacing:-.01em}
+.ios-sbar .ic{display:flex;gap:5px;align-items:center}.ios-sbar svg{fill:#000;color:#000}
+.ios-head{display:grid;grid-template-columns:52px 1fr 52px;align-items:end;padding:6px 10px 8px;background:rgba(246,246,248,.96);border-bottom:.5px solid #d6d6db}
+.ios-head .back{color:#007aff;display:flex;align-items:center;gap:4px;font-size:15px;align-self:start;padding-top:12px}
+.ios-head .back i{font-style:normal;background:#007aff;color:#fff;border-radius:10px;font-size:12px;padding:0 6px;line-height:18px}
+.ios-head .who{display:flex;flex-direction:column;align-items:center;gap:3px}
+.ios-head .av{width:46px;height:46px;border-radius:50%;background:linear-gradient(180deg,#a5a9b2,#848891);color:#fff;display:grid;place-items:center;font-size:17px;font-weight:600}
+.ios-head .who b{font-size:11.5px;font-weight:500}.ios-head .who em{font-style:normal;color:#8e8e93}
+.ios-head .vid{color:#007aff;justify-self:end;align-self:start;padding-top:14px}
+.thread{flex:1;overflow:hidden;padding:10px 14px 6px;display:flex;flex-direction:column;justify-content:flex-end;position:relative;z-index:0;gap:2px;font-size:13px;line-height:1.32;letter-spacing:-.01em}
+.stamp{text-align:center;color:#8e8e93;font-size:10.5px;margin:0 0 8px}.stamp b{font-weight:600}
+.thread .in,.thread .out{max-width:80%;padding:7px 11px;border-radius:17px;position:relative}
+.thread .in{background:#e9e9eb;align-self:flex-start}
+.thread .out{background:#0a84ff;color:#fff;align-self:flex-end;margin-top:8px}
+.thread .in.first+.in,.thread .in.mid{border-top-left-radius:5px}
+.thread .in.mid,.thread .in.first:not(.last){border-bottom-left-radius:5px}
+.thread .in.last:not(.first){border-top-left-radius:5px}
+.thread .out+.in{margin-top:8px}
+.thread .in.last::before,.thread .in.last::after,.thread .out.last::before,.thread .out.last::after{content:"";position:absolute;bottom:0;height:20px;z-index:-1}
+.thread .in.last::before{left:-7px;width:20px;background:#e9e9eb;border-bottom-right-radius:15px}
+.thread .in.last::after{left:-10px;width:10px;background:#fff;border-bottom-right-radius:10px}
+.thread .out.last::before{right:-7px;width:20px;background:#0a84ff;border-bottom-left-radius:15px}
+.thread .out.last::after{right:-10px;width:10px;background:#fff;border-bottom-left-radius:10px}
+.thread .rpt{width:80%;display:flex;flex-direction:column;gap:1px}
+.rpt .h{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:#6c6c70;margin-top:4px}.rpt .h:first-child{margin-top:0}
+.rpt .r{display:flex;justify-content:space-between;gap:10px}
+.rpt .r span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:500}
+.rpt .bad{color:#d70015;font-weight:600!important}.rpt .ok{color:#248a3d}
+.dlv{align-self:flex-end;font-size:10px;color:#8e8e93;font-weight:500;margin-top:2px}
+.ios-input{display:flex;align-items:center;gap:8px;padding:6px 12px 22px}
+.ios-input .plus{width:28px;height:28px;border-radius:50%;background:#e9e9eb;color:#7c7c80;display:grid;place-items:center;font-size:20px;font-weight:300;line-height:1}
+.ios-input .field{flex:1;border:1px solid #d1d1d6;border-radius:16px;padding:5px 12px;color:#b0b0b5;font-size:13px}
+.home-ind{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);width:110px;height:4px;border-radius:3px;background:#111}
 .phone-tag{position:absolute;left:16px;bottom:12px;font-size:.8rem;color:var(--mute)}
 @media(max-width:900px){.phone-wrap{order:2}}
 
@@ -201,3 +223,7 @@ footer a:hover{color:var(--ink)}
 .row .ph{position:relative}
 .row .ph img:not(.lg){position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .tl .ph{position:relative}
+.row .brand{display:block;height:38px;width:auto;margin-bottom:14px;filter:brightness(0) invert(1)}
+.row .brand.pk{height:50px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media(max-width:900px){.phone-wrap{flex-direction:column;gap:14px}.phone-tag{position:static}}
