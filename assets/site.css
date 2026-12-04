@@ -275,3 +275,4 @@ footer a:hover{color:var(--ink)}
 .post .back{margin-top:32px}.post .back a{color:var(--mute)}
 .top nav a{padding:12px 0;display:inline-block}.logo{display:inline-block;padding:12px 0}
 @media(max-width:700px){.stage .giant{display:none}}
+.why-ph{margin-top:28px;max-width:420px}
