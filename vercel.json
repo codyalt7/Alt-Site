@@ -8,11 +8,6 @@
       "permanent": true
     },
     {
-      "source": "/contact",
-      "destination": "/#contact",
-      "permanent": true
-    },
-    {
       "source": "/ventures",
       "destination": "/#ventures",
       "permanent": true
@@ -21,6 +16,201 @@
       "source": "/work",
       "destination": "/ai",
       "permanent": false
+    },
+    {
+      "source": "/contact",
+      "destination": "/#contact",
+      "permanent": true
+    },
+    {
+      "source": "/4-simple-activities-to-boost-mental-health",
+      "destination": "/blog/4-simple-activities-to-boost-mental-health",
+      "permanent": true
+    },
+    {
+      "source": "/1-minute-approach-to-change-your-life",
+      "destination": "/blog/1-minute-approach-to-change-your-life",
+      "permanent": true
+    },
+    {
+      "source": "/have-no-fear",
+      "destination": "/blog/have-no-fear",
+      "permanent": true
+    },
+    {
+      "source": "/hard-work-and-being-lucky",
+      "destination": "/blog/hard-work-and-being-lucky",
+      "permanent": true
+    },
+    {
+      "source": "/is-being-inconsistent-ruining-your-life",
+      "destination": "/blog/is-being-inconsistent-ruining-your-life",
+      "permanent": true
+    },
+    {
+      "source": "/true-wealth-your-freedom",
+      "destination": "/blog/true-wealth-your-freedom",
+      "permanent": true
+    },
+    {
+      "source": "/why-youre-not-the-best-version-of-yourself",
+      "destination": "/blog/why-youre-not-the-best-version-of-yourself",
+      "permanent": true
+    },
+    {
+      "source": "/seven-ways-to-train-your-brain-for-optimism",
+      "destination": "/blog/seven-ways-to-train-your-brain-for-optimism",
+      "permanent": true
+    },
+    {
+      "source": "/tricking-yourself-to-success",
+      "destination": "/blog/tricking-yourself-to-success",
+      "permanent": true
+    },
+    {
+      "source": "/the-power-of-resilience",
+      "destination": "/blog/the-power-of-resilience",
+      "permanent": true
+    },
+    {
+      "source": "/when-bad-things-happen",
+      "destination": "/blog/when-bad-things-happen",
+      "permanent": true
+    },
+    {
+      "source": "/winning-the-war-with-your-mind",
+      "destination": "/blog/winning-the-war-with-your-mind",
+      "permanent": true
+    },
+    {
+      "source": "/mental-healths-magic-pill",
+      "destination": "/blog/mental-healths-magic-pill",
+      "permanent": true
+    },
+    {
+      "source": "/inside-the-mind-of-a-master-procrastinator",
+      "destination": "/blog/inside-the-mind-of-a-master-procrastinator",
+      "permanent": true
+    },
+    {
+      "source": "/how-to-get-1-better-every-day",
+      "destination": "/blog/how-to-get-1-better-every-day",
+      "permanent": true
+    },
+    {
+      "source": "/1-way-to-live-a-rich-life",
+      "destination": "/blog/1-way-to-live-a-rich-life",
+      "permanent": true
+    },
+    {
+      "source": "/consulting",
+      "destination": "/ai",
+      "permanent": true
+    },
+    {
+      "source": "/mentorship",
+      "destination": "/ai",
+      "permanent": true
+    },
+    {
+      "source": "/products/mentorship",
+      "destination": "/ai",
+      "permanent": true
+    },
+    {
+      "source": "/checkout-game-changer",
+      "destination": "/ai",
+      "permanent": true
+    },
+    {
+      "source": "/checkout-the-accelerator",
+      "destination": "/ai",
+      "permanent": true
+    },
+    {
+      "source": "/checkout-the-foundation",
+      "destination": "/ai",
+      "permanent": true
+    },
+    {
+      "source": "/checkout-strategy-sprint",
+      "destination": "/ai",
+      "permanent": true
+    },
+    {
+      "source": "/the-infinite-game",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/the-infinite-game-2",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/30-day-challenge-checkout",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/products/30-day-challenge",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/category/:slug*",
+      "destination": "/blog",
+      "permanent": true
+    },
+    {
+      "source": "/feed",
+      "destination": "/blog/rss.xml",
+      "permanent": true
+    },
+    {
+      "source": "/blog/feed",
+      "destination": "/blog/rss.xml",
+      "permanent": true
+    },
+    {
+      "source": "/author/:slug*",
+      "destination": "/#story",
+      "permanent": true
+    },
+    {
+      "source": "/interiorpillars",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/shop",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/cody-alt-shop",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/checkout",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/customer-dashboard",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/products/:slug*",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
     }
   ],
   "headers": [
