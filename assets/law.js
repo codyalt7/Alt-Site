@@ -1,6 +1,6 @@
 // /law page settings
 var LAW = {
-  formEndpoint: "",   // Formspree form URL, e.g. "https://formspree.io/f/abcdwxyz" (delivers to cody@codyalt.com)
+  formEndpoint: "https://formspree.io/f/mbgykkpn",   // Formspree form (delivers to cody@codyalt.com)
   calendlyUrl: "https://calendly.com/cody-codyalt/new-meeting",
   monthlyPrice: 1500
 };
