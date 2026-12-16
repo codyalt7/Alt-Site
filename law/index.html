@@ -68,7 +68,7 @@
           <span>Desert Valley Injury Law · caller Marcus Delgado</span>
         </div>
       </div>
-      <div class="pl-wave" id="wave">
+      <div class="pl-wave" id="wave" data-peaks="0.84,0.78,0.70,0.89,0.76,0.41,1.00,0.64,0.63,0.61,0.90,0.78,0.64,0.80,0.77,0.65,0.70,0.83,0.78,0.73,0.56,0.77,0.73,0.83,0.74,0.59,0.78,0.76,0.63,0.77,0.87,0.63,0.74,0.69,0.75,0.61,0.85,0.67,0.80,0.72,0.69,0.56,0.76,0.86,0.71,0.84,0.65,0.84,0.71,0.62,0.73,0.82,0.76,0.68,0.40,0.06">
         <input class="pl-seek" id="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="Seek through the sample call">
       </div>
       <div class="pl-time"><span id="t-cur">0:00</span><span id="t-dur">1:28</span></div>
@@ -80,7 +80,7 @@
     <a class="btn" href="#test">Test my line free</a>
     <a class="btn line" href="https://calendly.com/cody-codyalt/new-meeting" target="_blank" rel="noopener" data-cal="hero">Book 15 minutes</a>
   </div>
-  <audio id="aud" preload="metadata" src="/assets/law/pi-after-hours-intake-sample.mp3"></audio>
+  <audio id="aud" preload="none" src="/assets/law/pi-after-hours-intake-sample.mp3"></audio>
 </div></section>
 
 <section class="band panel"><div class="wrap split">
@@ -154,16 +154,16 @@
   <div class="callviz" id="callviz">
     <ol class="tlv" id="steps">
       <li data-t="0"><span class="ts">9:40 PM</span><b>A call comes in</b></li>
-      <li data-t="2"><span class="ts">0:02</span><b>Answered on the 2nd ring</b><span class="d">As the firm, by name.</span></li>
-      <li data-t="8"><span class="ts">0:08</span><b>Name and callback number</b></li>
-      <li data-t="16"><span class="ts">0:16</span><b>Accident details</b><span class="d">Rear-ended on I-17.</span></li>
-      <li data-t="26" class="flag"><span class="ts">0:26</span><b>ER visit <em class="flg">Flagged</em></b><span class="d">Marked urgent for the attorney.</span></li>
-      <li data-t="34"><span class="ts">0:34</span><b>Fault and police report</b></li>
-      <li data-t="42"><span class="ts">0:42</span><b>Other driver's insurer</b></li>
-      <li data-t="49" class="flag"><span class="ts">0:49</span><b>No lawyer yet <em class="flg">Flagged</em></b><span class="d">The adjuster wants a recorded statement.</span></li>
-      <li data-t="57"><span class="ts">0:57</span><b>“Talk to the attorney before any recorded statement.”</b></li>
-      <li data-t="67"><span class="ts">1:07</span><b>Consult booked for 8:30 AM</b><span class="d">On the firm's calendar.</span></li>
-      <li data-t="80"><span class="ts">1:20</span><b>Text to the attorney</b><span class="d">Before the caller hangs up.</span></li>
+      <li data-t="3.6"><span class="ts">0:04</span><b>Answered on the 2nd ring</b><span class="d">“Desert Valley Injury Law, this is Ava.”</span></li>
+      <li data-t="14.2"><span class="ts">0:14</span><b>Name and callback number</b></li>
+      <li data-t="24.7"><span class="ts">0:25</span><b>Accident details</b><span class="d">Rear-ended on I-17, southbound near Camelback, around 4:30.</span></li>
+      <li data-t="36.3" class="flag"><span class="ts">0:36</span><b>ER visit <em class="flg">Flagged</em></b><span class="d">Flagged for the on-call attorney tonight.</span></li>
+      <li data-t="44.9"><span class="ts">0:45</span><b>Fault and police report</b><span class="d">Hit from behind. Police wrote a report.</span></li>
+      <li data-t="53.1"><span class="ts">0:53</span><b>Other driver's insurer</b><span class="d">State Farm.</span></li>
+      <li data-t="57.2" class="flag"><span class="ts">0:57</span><b>No lawyer yet <em class="flg">Flagged</em></b><span class="d">The adjuster wants a recorded statement tomorrow.</span></li>
+      <li data-t="66.1"><span class="ts">1:06</span><b>Talk to the attorney before any recorded statement</b></li>
+      <li data-t="73.1"><span class="ts">1:13</span><b>Consult booked for 8:30 AM</b><span class="d">Free consultation, first thing tomorrow.</span></li>
+      <li data-t="86"><span class="ts">1:26</span><b>Text to the attorney</b><span class="d">Sent as the call ends.</span></li>
     </ol>
 
     <figure class="lock-wrap" aria-label="Sample: the text the attorney gets at the end of the call">
@@ -183,10 +183,37 @@
     </figure>
   </div>
 
+  <div class="vs">
+    <div class="vs-miss"><span class="vs-h">Voicemail at 9:40 PM</span><p>They hang up and call the next firm on their list. By the time your office opens, they may already be talking to someone else.</p></div>
+    <div class="vs-book"><span class="vs-h">Booked at 9:40 PM</span><p>The consult is set for 8:30 the next morning. Your attorney is the first lawyer they talk to, before they give the adjuster a recorded statement.</p></div>
+  </div>
+  <p class="vs-line">Same caller, same injury. The difference is who answers.</p>
+
   <details class="tx">
     <summary>Read the transcript</summary>
     <div class="tx-body" id="tx">
-<!--TRANSCRIPT-->
+      <p class="dir">DESERT VALLEY INJURY LAW (fictional sample firm) - after-hours PI intake, sample recording, 9:40 PM weeknight</p>
+      <p class="dir">RING, RING (answered on the second ring)</p>
+      <p><b>Ava:</b> Desert Valley Injury Law, this is Ava. How can I help you tonight?</p>
+      <p><b>Marcus:</b> Hi... I got rear-ended on the I-17 today. My neck's really hurting.</p>
+      <p><b>Ava:</b> I'm sorry to hear that. Can I get your name and a good callback number?</p>
+      <p><b>Marcus:</b> Marcus Delgado. 602-555-0147.</p>
+      <p><b>Ava:</b> Thanks, Marcus. What time was it, and where on the I-17?</p>
+      <p><b>Marcus:</b> Around 4:30, southbound near Camelback.</p>
+      <p><b>Ava:</b> Got it. Have you seen a doctor or gone to the ER?</p>
+      <p><b>Marcus:</b> Yeah, I went to the ER tonight. My neck and back are pretty sore.</p>
+      <p><b>Ava:</b> Okay, I'll flag this for our on-call attorney tonight. Who was at fault, and is there a police report?</p>
+      <p><b>Marcus:</b> The other guy hit me from behind. And yeah, the police wrote a report.</p>
+      <p><b>Ava:</b> Do you know who the other driver is insured with?</p>
+      <p><b>Marcus:</b> State Farm.</p>
+      <p><b>Ava:</b> And have you hired a lawyer, or talked to an insurance adjuster?</p>
+      <p><b>Marcus:</b> No lawyer. Their adjuster called and wants a recorded statement tomorrow.</p>
+      <p><b>Ava:</b> Okay. Before you give any recorded statement to the other driver's insurance, the attorney will want to talk with you first.</p>
+      <p><b>Ava:</b> I can book you a free consultation tomorrow at 8:30 AM. Does that work?</p>
+      <p><b>Marcus:</b> Yeah, that works. Thank you.</p>
+      <p><b>Ava:</b> You're all set, Marcus. A text confirmation is on its way. Take care tonight.</p>
+      <p class="dir">[call ends]</p>
+      <p class="dir">[text tone] Attorney receives: "New case booked: rear-end MVA, ER visit, other driver at fault, State Farm"</p>
     </div>
   </details>
 </div></section>

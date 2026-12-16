@@ -37,7 +37,7 @@ var LAW = {
 
   // Audio player + call timeline
   var au=$('#aud'), seek=$('#seek'), wave=$('#wave'), cur=$('#t-cur'), durEl=$('#t-dur');
-  var viz=$('#callviz'), steps=$$('#steps li'), notif=$('#notif'), FALLBACK=88.7, bars=[];
+  var viz=$('#callviz'), steps=$$('#steps li'), notif=$('#notif'), FALLBACK=88.64, bars=[];
   function fmt(t){t=Math.max(0,Math.floor(t||0));return Math.floor(t/60)+':'+('0'+t%60).slice(-2)}
   function dur(){return isFinite(au.duration)&&au.duration>0?au.duration:FALLBACK}
 

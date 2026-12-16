@@ -422,3 +422,12 @@ footer a:hover{color:var(--ink)}
 @media(min-width:760px){.sticky{display:none}}
 @media(max-width:759px){body.law{padding-bottom:76px}}
 @media(prefers-reduced-motion:reduce){.calls.reveal li,.notif,.tlv li,.sticky,.bar i{transition:none}}
+.tx-body .dir{color:var(--mute);font-size:.9rem}
+.vs{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:44px}
+@media(max-width:700px){.vs{grid-template-columns:minmax(0,1fr)}}
+.vs>div{border:1px solid var(--hair);border-radius:10px;padding:22px 24px;background:var(--panel)}
+.vs .vs-book{border-color:var(--cy);background:linear-gradient(135deg,rgba(1,183,255,.10),rgba(1,183,255,0) 60%),var(--panel)}
+.vs-h{display:block;font-family:var(--wide);font-size:.82rem;text-transform:uppercase;letter-spacing:.03em;margin-bottom:10px;color:var(--mute)}
+.vs-book .vs-h{color:var(--cy)}
+.vs p{margin:0;color:var(--soft)}
+.vs-line{margin:18px 0 0;font-weight:600}
