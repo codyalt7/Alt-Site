@@ -6,11 +6,18 @@ Static site: plain HTML and CSS, no build step. Hosted on Vercel.
 - `/` homepage (`index.html`)
 - `/ai` offer for business owners doing $5–50M (`ai/index.html`)
 - `/construction` contractor version of the offer (`construction/index.html`)
+- `/law` after-hours intake for personal injury firms (`law/index.html`, script `assets/law.js`, sample call audio in `assets/law/`)
 - `/blog` "The Infinite Game" posts imported from the old WordPress site (`blog/`)
 - `404.html` page-not-found
 
 ## Settings
 - `assets/config.js` holds the Calendly link used by the booking section.
+- `assets/law.js` (top of file) holds the /law form endpoint (Formspree), its Calendly link and the $1,500 monthly price used in the calculator.
+
+## Tracking (/law)
+- Events: `law_page_view`, `law_play`, `law_calc_used`, `law_form_submit`, `law_calendly_click`. Each carries the visit's UTM tags.
+- Sent to Vercel Web Analytics (turn it on in the Vercel project under Analytics; custom events need a Pro plan), and to GA4 `gtag` / `dataLayer` if one is added.
+- UTM tags from the email link are kept for the visit and passed into the form submission and the Calendly links.
 - `vercel.json` holds clean URLs and the redirects from the old WordPress addresses.
 
 ## Search and sharing
