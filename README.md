@@ -6,7 +6,7 @@ Static site: plain HTML and CSS, no build step. Hosted on Vercel.
 - `/` homepage (`index.html`)
 - `/ai` offer for business owners doing $5–50M (`ai/index.html`)
 - `/construction` contractor version of the offer (`construction/index.html`)
-- `/law` after-hours intake for personal injury firms (`law/index.html`, script `assets/law.js`, sample call audio in `assets/law/`)
+- `/law` after-hours intake for personal injury firms (`law/index.html`, styles `assets/law.css`, script `assets/law.js`, sample call audio in `assets/law/`)
 - `/blog` "The Infinite Game" posts imported from the old WordPress site (`blog/`)
 - `404.html` page-not-found
 
@@ -19,6 +19,7 @@ Static site: plain HTML and CSS, no build step. Hosted on Vercel.
 - Sent to Vercel Web Analytics (turn it on in the Vercel project under Analytics; custom events need a Pro plan), and to GA4 `gtag` / `dataLayer` if one is added.
 - UTM tags from the email link are kept for the visit and passed into the form submission and the Calendly links.
 - `vercel.json` holds clean URLs and the redirects from the old WordPress addresses.
+- Browsers cache everything in `/assets/` for 7 days. When you change a CSS or JS file a page already uses, bump the `?v=` number where the page links it (for example `/assets/law.css?v=2`), or returning visitors keep the old file.
 
 ## Search and sharing
 - `sitemap.xml`, `robots.txt` (search engines and AI crawlers allowed), `llms.txt` (plain-text summary for AI assistants), `blog/rss.xml`.

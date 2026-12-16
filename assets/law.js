@@ -121,21 +121,35 @@ var LAW = {
   // Free line test form
   var form=$('#lead'), err=$('#lead-err');
   KEYS.forEach(function(k){if(form.elements[k]) form.elements[k].value=utm[k]||''});
+  var fields=$$('.fld input',form), btn=$('button',form), lbl=$('.lbl',btn);
+  function check(i){
+    var v=i.value.trim(), ok=v!=='';
+    if(ok&&i.type==='email') ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(ok&&i.type==='tel') ok=v.replace(/\D/g,'').length>=10;
+    i.parentNode.classList.toggle('bad',!ok);
+    i.setAttribute('aria-invalid',String(!ok));
+    return ok;
+  }
+  fields.forEach(function(i){
+    i.addEventListener('blur',function(){if(i.value.trim()) check(i)});
+    i.addEventListener('input',function(){if(i.parentNode.classList.contains('bad')) check(i)});
+  });
   form.addEventListener('submit',function(e){
     e.preventDefault();
     if(form.elements._gotcha.value) return;
-    if(!form.checkValidity()){form.reportValidity();return}
-    var btn=$('button',form);
-    btn.disabled=true; btn.textContent='Sending…'; err.hidden=true;
+    var bad=fields.filter(function(i){return !check(i)});
+    if(bad.length){bad[0].focus();return}
+    btn.disabled=true; form.classList.add('busy'); lbl.textContent='Sending…'; err.hidden=true;
     var fd=new FormData(form); fd.append('page',location.origin+location.pathname);
     var go=LAW.formEndpoint?fetch(LAW.formEndpoint,{method:'POST',body:fd,headers:{Accept:'application/json'}}):Promise.reject();
     go.then(function(r){
       if(!r.ok) throw new Error(r.status);
       track('law_form_submit');
-      $('#lead-wrap').innerHTML='<div class="sent" role="status" tabindex="-1"><b>Got it.</b><p>You\'ll have your recordings within 7 days.</p></div>';
-      $('#lead-wrap .sent').focus();
+      var w=$('#lead-wrap'); w.className='';
+      w.innerHTML='<div class="sent" role="status" tabindex="-1"><svg width="28" height="28" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="none" stroke="currentColor" stroke-width="2"/><path d="m7 12.5 3.2 3.2L17 9" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Got it.</b><p>You\'ll have your recordings within 24 hours.</p></div></div>';
+      $('.sent',w).focus();
     }).catch(function(){
-      btn.disabled=false; btn.textContent='Test my line'; err.hidden=false;
+      btn.disabled=false; form.classList.remove('busy'); lbl.textContent='Test my line'; err.hidden=false;
     });
   });
 

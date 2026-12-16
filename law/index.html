@@ -31,6 +31,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Krona+One&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/law.css?v=2">
 </head>
 <body class="law">
 
@@ -299,16 +300,17 @@
       <p class="lede">We'll call your intake line on a few different nights this week, like a new client would. You get the recordings and a one-page summary of what a caller actually hit: rings, voicemail, menus, hold time. No cost and nothing to sign.</p>
       <p class="body alt">Rather just talk? <a href="https://calendly.com/cody-codyalt/new-meeting" target="_blank" rel="noopener" data-cal="offer">Book 15 minutes</a></p>
     </div>
-    <div id="lead-wrap">
-      <form class="lead" id="lead" method="post" action="#">
-        <label>Name<input name="name" autocomplete="name" required></label>
-        <label>Firm<input name="firm" autocomplete="organization" required></label>
-        <label>Intake phone number<input name="intake_phone" type="tel" autocomplete="tel" inputmode="tel" required></label>
-        <label>Email<input name="email" type="email" autocomplete="email" required></label>
+    <div id="lead-wrap" class="lead-card">
+      <form class="lead" id="lead" method="post" action="https://formspree.io/f/mbgykkpn" novalidate>
+        <div class="fld"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" placeholder="Full name" required aria-describedby="f-name-m"><span class="msg" id="f-name-m">Enter your name.</span></div>
+        <div class="fld"><label for="f-firm">Firm</label><input id="f-firm" name="firm" autocomplete="organization" placeholder="Your firm's name" required aria-describedby="f-firm-m"><span class="msg" id="f-firm-m">Enter your firm's name.</span></div>
+        <div class="fld"><label for="f-phone">Intake phone number</label><input id="f-phone" name="intake_phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="The number new clients call" required aria-describedby="f-phone-m"><span class="msg" id="f-phone-m">Enter the full number, with area code.</span></div>
+        <div class="fld"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" autocapitalize="off" spellcheck="false" placeholder="you@yourfirm.com" required aria-describedby="f-email-m"><span class="msg" id="f-email-m">Enter a valid email.</span></div>
         <input type="hidden" name="_subject" value="Free line test request (codyalt.com/law)">
         <input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign"><input type="hidden" name="utm_content"><input type="hidden" name="utm_term">
-        <label class="hp" aria-hidden="true">Leave blank<input name="_gotcha" tabindex="-1" autocomplete="off"></label>
-        <button class="btn" type="submit">Test my line</button>
+        <div class="hp" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden"><label for="f-gt">Leave blank</label><input id="f-gt" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+        <button class="btn" type="submit"><span class="spin" aria-hidden="true"></span><span class="lbl">Test my line</span></button>
+        <p class="note">Free. We only use this to send your recordings.</p>
         <p class="err" id="lead-err" role="alert" hidden>That didn't go through. Try again, or book 15 minutes instead.</p>
       </form>
     </div>
@@ -334,6 +336,6 @@
 
 <div class="sticky" id="sticky"><a class="btn" href="#test">Test my line free</a></div>
 
-<script src="/assets/law.js" defer></script>
+<script src="/assets/law.js?v=2" defer></script>
 </body>
 </html>
