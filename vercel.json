@@ -211,6 +211,21 @@
       "source": "/home",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/x",
+      "destination": "/ai/apply?src=x",
+      "permanent": false
+    },
+    {
+      "source": "/li",
+      "destination": "/ai/apply?src=li",
+      "permanent": false
+    },
+    {
+      "source": "/nl",
+      "destination": "/ai/apply?src=nl",
+      "permanent": false
     }
   ],
   "headers": [

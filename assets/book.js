@@ -1,5 +1,6 @@
 // Renders the Calendly embed into #cal, or a fallback if no link is set.
 (function(){
+  var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
   var el=document.getElementById('cal'); if(!el) return;
   var S=window.SITE||{}, url=S.calendlyUrl, email=S.email;
   if(url){
@@ -10,5 +11,4 @@
       (email?'<a class="btn" href="mailto:'+email+'?subject=Free%2030-minute%20call">Email me to book</a>':
       '<a class="btn" href="https://www.linkedin.com/in/codyalt/" rel="noopener">Message me on LinkedIn</a>')+'</div>';
   }
-  var y=document.getElementById('yr'); if(y) y.textContent=new Date().getFullYear();
 })();

@@ -11,7 +11,11 @@ Static site: plain HTML and CSS, no build step. Hosted on Vercel.
 - `404.html` page-not-found
 
 ## Settings
-- `assets/config.js` holds the Calendly link used by the booking section.
+- `assets/config.js` holds the Calendly link (used by the calendar on /ai/apply for qualified applicants).
+- `/ai/apply` (`ai/apply/index.html`, `assets/apply.js`): 3-step application. Qualified (revenue $1M+, not "Just exploring", budget not "Not right now") sees the calendar; everyone else gets a thank-you screen. Settings at the top of `assets/apply.js`: `sheetEndpoint` (Google Apps Script web app that saves a Sheet row and emails Cody) and `formEndpoint` (Formspree, used only while `sheetEndpoint` is empty). Script source: `tools/apply-sheet.gs`.
+- `/ai/booked` (`assets/booked.js`): after booking. Welcome video goes in `data-src` on `#welcome`. Add-to-calendar buttons appear when Calendly redirects here with event details.
+- Short links: /x, /li, /nl redirect to /ai/apply?src=x|li|nl.
+- Events: apply_start, apply_step_2, apply_step_3, apply_submit_qualified, apply_submit_review, call_booked (Vercel Web Analytics, plus gtag/dataLayer if added).
 - `assets/law.js` (top of file) holds the /law form endpoint (Formspree), its Calendly link and the $1,500 monthly price used in the calculator.
 
 ## Tracking (/law)
