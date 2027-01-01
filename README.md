@@ -4,7 +4,7 @@ Static site: plain HTML and CSS, no build step. Hosted on Vercel.
 
 ## Pages
 - `/` homepage (`index.html`)
-- `/ai` offer for business owners doing $1–50M (`ai/index.html`)
+- `/ai` offer for business owners (`ai/index.html`)
 - `/construction` contractor version of the offer (`construction/index.html`)
 - `/law` after-hours intake for personal injury firms (`law/index.html`, styles `assets/law.css`, script `assets/law.js`, sample call audio in `assets/law/`)
 - `/blog` "The Infinite Game" posts imported from the old WordPress site (`blog/`)
