@@ -12,7 +12,7 @@ Static site: plain HTML and CSS, no build step. Hosted on Vercel.
 
 ## Settings
 - `assets/config.js` holds the Calendly link (used by the calendar on /ai/apply for qualified applicants).
-- `/ai/apply` (`ai/apply/index.html`, `assets/apply.js`): 3-step application. Qualified (revenue $1M+, not "Just exploring", budget not "Not right now") sees the calendar; everyone else gets a thank-you screen. Settings at the top of `assets/apply.js`: `sheetEndpoint` (Google Apps Script web app that saves a Sheet row and emails Cody) and `formEndpoint` (Formspree, used only while `sheetEndpoint` is empty). Script source: `tools/apply-sheet.gs`.
+- `/ai/apply` (`ai/apply/index.html`, `assets/apply.js`): 3-step application. Qualified (timeline not "Just exploring" and budget not "Not right now"; revenue is asked but doesn't gate) sees the calendar; everyone else gets a thank-you screen. Settings at the top of `assets/apply.js`: `sheetEndpoint` (Google Apps Script web app that saves a Sheet row and emails Cody) and `formEndpoint` (Formspree, used only while `sheetEndpoint` is empty). Script source: `tools/apply-sheet.gs`.
 - `/ai/booked` (`assets/booked.js`): after booking. Welcome video goes in `data-src` on `#welcome`. Add-to-calendar buttons appear when Calendly redirects here with event details.
 - Short links: /x, /li, /nl redirect to /ai/apply?src=x|li|nl.
 - Events: apply_start, apply_step_2, apply_step_3, apply_submit_qualified, apply_submit_review, call_booked (Vercel Web Analytics, plus gtag/dataLayer if added).

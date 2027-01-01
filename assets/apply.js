@@ -126,7 +126,8 @@ var APPLY = {
       ninety_day_goal:val('ninety_day_goal'), tools:val('tools'), timeline:radio('timeline'), budget:radio('budget'),
       heard:radio('heard'), heard_other:val('heard_other')
     };
-    p.qualified=p.revenue!=='Under $1M'&&p.timeline!=='Just exploring'&&p.budget!=='Not right now';
+    // Revenue is asked for context only; it doesn't decide who sees the calendar
+    p.qualified=p.timeline!=='Just exploring'&&p.budget!=='Not right now';
     p.routing=p.qualified?'Qualified: calendar shown':'Review: no calendar';
     KEYS.forEach(function(k){p[k]=attr[k]||''});
     p.landing_page=attr.landing_page||''; p.referrer=attr.referrer||'';
